@@ -16,7 +16,7 @@ pipeline{
         stage('Build'){
             steps{
                 bat """
-                python calculate.py > artifacts.txt
+                python calculator.py > artifacts.txt
                 """
             }
         }
